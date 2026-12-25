@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XAUUSD Signal Dashboard</title>
+<style>
+body{margin:0;font-family:Arial;background:#0b0f14;color:#fff;padding:20px}
+.card{background:#151c24;border:1px solid #26313d;border-radius:16px;padding:20px;margin:16px 0}
+h1{color:#f5c542}.buy{color:#22c55e;font-size:32px;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.label{color:#94a3b8;font-size:13px}.value{font-size:22px;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>XAUUSD Signal Dashboard</h1>
+<p>YANSTD Institutional SMC Scalper</p>
+<div class="card">
+<div class="label">SIGNAL</div>
+<div class="buy" id="signal">WAITING</div>
+<p id="status">EA belum sambung lagi</p>
+</div>
+<div class="card grid">
+<div><div class="label">ENTRY</div><div class="value" id="entry">-</div></div>
+<div><div class="label">TIMEFRAME</div><div class="value" id="tf">-</div></div>
+<div><div class="label">STOP LOSS</div><div class="value" id="sl">-</div></div>
+<div><div class="label">TAKE PROFIT</div><div class="value" id="tp">-</div></div>
+</div>
+</body>
+</html>
